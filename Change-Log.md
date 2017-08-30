@@ -75,6 +75,7 @@ This is the list of remaining accessibility todo's, in no particular order:
 * Skip links back to the top of the page, for non-completed routes?
 * Remove the `a`, `b`, `c`, `d` labels
 * Transcripts for the help guide videos
+* Change the skip-link text to say "skip to active question" instead of just main content?
 
 ### Content-related
 * Alt-text for images (algebra)
