@@ -1,0 +1,82 @@
+This page tracks the changes to the student app, made since August 2017, many of which are for accessibility. Note that many of the actual code changes are in the [fbw-platform-common repository](https://github.com/wombats-writing-code/fbw-platform-common), but are included here for ease of comprehension.
+
+# Tagged releases
+These can be found on the [release](https://github.com/wombats-writing-code/fbw-student/releases) page for this repository. They include tagged code releases for version control.
+
+## 2018.08.r1
+This is the last release prior to any accessibility changes. It included the following changes:
+
+### Added
+* Some of the `spec` test files were not getting run; added those back and fixed them. Specifically `getStudentResult`, `authenticateGuest`, and the component tests.
+
+### Fixed
+* (instructor) Launching phase II works, when more than one phase II present.
+* (instructor) Viewing individual student results for phase I and phase II works.
+* (instructor) Correctly show all "failing" outcomes.
+* (instructor) Automatically creates users for all students enrolled in the class (so they show up in the grade tables).
+
+* Guest login button only activates when a valid username is typed into the box.
+* Login screen scrolls vertically (so low-resolution devices can use guest login).
+* Refactor guest login identifiers to avoid collisions (when guest users got logged in as an existing guest).
+
+## 2018.08.r2
+This is the first attempt at including some minor accessibility changes, and it was deployed on production for Fall 2017 on August 25, around noon EDT. It included the following changes:
+
+### Added
+* Alt-text on the target carousel icons.
+* Alt-text on the target / waypoint icons on the left of each question.
+* Alt-text for the Fly-by-wire "home" link.
+* `Hide / expand question` text next to the question card toggle.
+* Empty alt-text for the Fly-by-wire "home" image.
+* Increase all font-sizes on the main page (not login page) to 16pt.
+* `Goal: ` label to the goal for teach question.
+* Help button that opens the guide.
+
+### Changed
+* Removed italic fonts for the next question cue and goal texts.
+* `Target` replaced with `Goal` throughout.
+
+## 2017.xx.xx-rc1
+This work-in-progress version includes many more accessibility changes, and is planned for release before Spring 2018. Changes include:
+
+### Added
+* Alt-text for the checkmark / red X next to the choices.
+* Alt-text for the screenshots in the help guides.
+* `aria-expanded` attribute on the toggle question card button.
+* `aria-label` on the solution group, to quickly announce correct / incorrect.
+* Bottom border to indicate the selected directive and targets.
+* Correct / Incorrect text above the solution text.
+* Document `title` that accurately describes each route.
+* More padding below the `submit` button, so it is not on the edge of the screen.
+* More descriptive `aria-label`s for the directive and target carousels, so it includes information about the number of questions remaining and tried / achieved status.
+* "Pick a new goal" link at the bottom of the last target question route.
+* Skip-link that goes to the main content (the active question).
+
+### Changed
+* After selecting a choice, the focus does not automatically go to the `submit` button. This works better with screen readers.
+* After submitting a response, the focus goes to the solution box, instead of the next question's first choice. Note that this also affects the scroll -- instead of scrolling all the way to the bottom of the page, the viewport stops with the solution box at the top.
+* `aria-label` for the hide / expand control to just say "toggle the choices and solution".
+* `Hide / expand question` now says `hide / show choices`.
+* Help button is now a link, which is semantically more correct.
+* `Tried` and `Achieved` badges on the directive carousel are now styled text, instead of images.
+* "Try next goal question" link text changed to instruct students to pick a different goal question, and scrolls back to the target carousel instead of auto-magically selecting the next goal question (confusing for screen readers).
+* Use radio buttons for the choices instead of the custom widget.
+* Use `fieldset` and `legend` for the question text & radio buttons.
+
+## TODOs
+This is the list of remaining accessibility todo's, in no particular order:
+* Show the focus ring for the directive and target carousels.
+* Improve the focus ring contrast in the nav bar.
+* Check contrast on nav bar.
+* Check contrast on login page (more complicated, because of more visual elements).
+* Check font-size on login page, specifically the footer information.
+* Better error messaging for invalid guest usernames on login page.
+* Need to test with kurzweil
+* Skip links back to the top of the page, for non-completed routes?
+* Remove the `a`, `b`, `c`, `d` labels
+* Transcripts for the help guide videos
+
+### Content-related
+* Alt-text for images (algebra)
+* `scope="row"` for tables (accounting)
+* Change accounting equations to latex (accounting)
