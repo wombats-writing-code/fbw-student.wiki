@@ -76,6 +76,7 @@ This is the list of remaining accessibility todo's, in no particular order:
 * Remove the `a`, `b`, `c`, `d` labels
 * Transcripts for the help guide videos
 * Change the skip-link text to say "skip to active question" instead of just main content?
+* Add focus ring outline back, for non-VoiceOver users, too.
 
 ### Content-related
 * Alt-text for images (algebra)
