@@ -61,6 +61,7 @@ This work-in-progress version includes many more accessibility changes, and is p
 * `aria-label` for the hide / expand control to just say "toggle the choices and solution".
 * `Hide / expand question` now says `hide / show choices`.
 * Help button is now a link, which is semantically more correct.
+* Remove the `a`, `b`, `c`, `d` labels
 * `Tried` and `Achieved` badges on the directive carousel are now styled text, instead of images.
 * "Try next goal question" link text changed to instruct students to pick a different goal question, and scrolls back to the target carousel instead of auto-magically selecting the next goal question (confusing for screen readers).
 * Use radio buttons for the choices instead of the custom widget.
@@ -74,7 +75,6 @@ This is the list of remaining accessibility todo's, in no particular order:
 * Better error messaging for invalid guest usernames on login page.
 * Need to test with kurzweil
 * Skip links back to the top of the page, for non-completed routes?
-* Remove the `a`, `b`, `c`, `d` labels
 * Transcripts for the help guide videos
 * ~~Change the skip-link text to say "skip to active question" instead of just main content?~~ Don't do this, because the `skip to main content` is on the select-course and select-mission pages, too.
 
