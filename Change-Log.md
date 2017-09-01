@@ -47,9 +47,12 @@ This work-in-progress version includes many more accessibility changes, and is p
 * Bottom border to indicate the selected directive and targets.
 * Correct / Incorrect text above the solution text.
 * Document `title` that accurately describes each route.
+* Focus ring outline for all links / buttons / MathJax menus.
+* Improve the focus ring contrast in the nav bar.
 * More padding below the `submit` button, so it is not on the edge of the screen.
 * More descriptive `aria-label`s for the directive and target carousels, so it includes information about the number of questions remaining and tried / achieved status.
 * "Pick a new goal" link at the bottom of the last target question route.
+* Show the focus ring for the directive and target carousels.
 * Skip-link that goes to the main content (the active question).
 
 ### Changed
@@ -65,8 +68,6 @@ This work-in-progress version includes many more accessibility changes, and is p
 
 ## TODOs
 This is the list of remaining accessibility todo's, in no particular order:
-* Show the focus ring for the directive and target carousels.
-* Improve the focus ring contrast in the nav bar.
 * Check contrast on nav bar.
 * Check contrast on login page (more complicated, because of more visual elements).
 * Check font-size on login page, specifically the footer information.
@@ -75,8 +76,7 @@ This is the list of remaining accessibility todo's, in no particular order:
 * Skip links back to the top of the page, for non-completed routes?
 * Remove the `a`, `b`, `c`, `d` labels
 * Transcripts for the help guide videos
-* Change the skip-link text to say "skip to active question" instead of just main content?
-* Add focus ring outline back, for non-VoiceOver users, too.
+* ~~Change the skip-link text to say "skip to active question" instead of just main content?~~ Don't do this, because the `skip to main content` is on the select-course and select-mission pages, too.
 
 ### Content-related
 * Alt-text for images (algebra)
