@@ -48,6 +48,8 @@ This work-in-progress version includes many more accessibility changes, and is p
 * Correct / Incorrect text above the solution text.
 * Document `title` that accurately describes each route.
 * Focus ring outline for all links / buttons / MathJax menus.
+* Focus ring on login page links / buttons / inputs.
+* Focus ring on logout page link.
 * Improve the focus ring contrast in the nav bar.
 * More padding below the `submit` button, so it is not on the edge of the screen.
 * More descriptive `aria-label`s for the directive and target carousels, so it includes information about the number of questions remaining and tried / achieved status.
