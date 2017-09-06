@@ -3,7 +3,7 @@ This page tracks the changes to the student app, made since August 2017, many of
 # Tagged releases
 These can be found on the [release](https://github.com/wombats-writing-code/fbw-student/releases) page for this repository. They include tagged code releases for version control.
 
-## 2018.08.r1
+## 2017.08.r1
 This is the last release prior to any accessibility changes. It included the following changes:
 
 ### Added
@@ -19,7 +19,7 @@ This is the last release prior to any accessibility changes. It included the fol
 * Login screen scrolls vertically (so low-resolution devices can use guest login).
 * Refactor guest login identifiers to avoid collisions (when guest users got logged in as an existing guest).
 
-## 2018.08.r2
+## 2017.08.r2
 This is the first attempt at including some minor accessibility changes, and it was deployed on production for Fall 2017 on August 25, around noon EDT. It included the following changes:
 
 ### Added
