@@ -56,6 +56,7 @@ This work-in-progress version includes many more accessibility changes, and is p
 * "Pick a new goal" link at the bottom of the last target question route.
 * Show the focus ring for the directive and target carousels.
 * Skip-link that goes to the main content (the active question).
+* Skip links back to the top of the page, at the bottom of each route.
 
 ### Changed
 * After selecting a choice, the focus does not automatically go to the `submit` button. This works better with screen readers.
@@ -75,8 +76,7 @@ This is the list of remaining accessibility todo's, in no particular order:
 * Check contrast on login page (more complicated, because of more visual elements).
 * Check font-size on login page, specifically the footer information.
 * Better error messaging for invalid guest usernames on login page.
-* Need to test with kurzweil
-* Skip links back to the top of the page, for non-completed routes?
+* ~~Need to test with kurzweil~~  Done -- reads okay.
 * Transcripts for the help guide videos
 * ~~Change the skip-link text to say "skip to active question" instead of just main content?~~ Don't do this, because the `skip to main content` is on the select-course and select-mission pages, too.
 
