@@ -78,7 +78,7 @@ This is the list of remaining accessibility todo's, in no particular order:
 * Check font-size on login page, specifically the footer information.
 * Better error messaging for invalid guest usernames on login page.
 * ~~Need to test with kurzweil~~  Done -- reads okay.
-* ~~Change the skip-link text to say "skip to active question" instead of just main content?~~ Don't do this, because the `skip to main content` is on the select-course and select-mission pages, too.
+* ~~Change the skip-link text to say "skip to active question" instead of just main content?~~ Don't do this, because the `skip to main content` is on the select-course and select-mission pages, too, so changing the text would be confusing.
 
 ### Content-related
 * Alt-text for images (algebra)
