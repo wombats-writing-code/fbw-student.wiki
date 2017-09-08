@@ -59,6 +59,9 @@ This work-in-progress version includes many more accessibility changes, and is p
 * Skip links back to the top of the page, at the bottom of each route.
 * Transcripts for the help guide videos
 
+* Current score status at the top of each mission
+* Modal that appears when you finish a mission, with the overall score (also appears on closed missions)
+
 ### Changed
 * After selecting a choice, the focus does not automatically go to the `submit` button. This works better with screen readers.
 * After submitting a response, the focus goes to the solution box, instead of the next question's first choice. Note that this also affects the scroll -- instead of scrolling all the way to the bottom of the page, the viewport stops with the solution box at the top.
