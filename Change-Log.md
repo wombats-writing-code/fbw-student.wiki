@@ -77,6 +77,7 @@ This work-in-progress version includes many more accessibility changes, and is p
 * "Try next goal question" link text changed to instruct students to pick a different goal question, and scrolls back to the target carousel instead of auto-magically selecting the next goal question (confusing for screen readers).
 * Use radio buttons for the choices instead of the custom widget.
 * Use `fieldset` and `legend` for the question text & radio buttons.
+* Wording in `NextCue.js`; removed `Not quite` from the cues.
 
 ## TODOs
 This is the list of remaining accessibility todo's, in no particular order:
