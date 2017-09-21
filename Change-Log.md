@@ -46,29 +46,33 @@ This work-in-progress version includes many more accessibility changes, and is p
 * `aria-label` on the solution group, to quickly announce correct / incorrect.
 * Bottom border to indicate the selected directive and targets.
 * Correct / Incorrect text above the solution text.
-* Document `title` that accurately describes each route.
+* Document `title` that accurately describes each route, with `aria-live` announcement on load of new page.
 * Focus ring outline for all links / buttons / MathJax menus.
 * Focus ring on login page links / buttons / inputs.
 * Focus ring on logout page link.
+* Focus ring should automatically disable after the first click, when using a mouse, but appear when using tab / keyboard navigation.
 * Improve the focus ring contrast in the nav bar.
+* "More" indicator so that student knows there is more stuff at the bottom of the screen, so they scroll down.
 * More padding below the `submit` button, so it is not on the edge of the screen.
 * More descriptive `aria-label`s for the directive and target carousels, so it includes information about the number of questions remaining and tried / achieved status.
+* New column "Goals Achieved" in the instructor app.
 * "Pick a new goal" link at the bottom of the last target question route.
 * Show the focus ring for the directive and target carousels.
 * Skip-link that goes to the main content (the active question).
-* Skip links back to the top of the page, at the bottom of each route.
+* Skip links back to the top of the page (directive carousel and target carousel), at the bottom of each route.
 * Transcripts for the help guide videos
 
-* Current score status at the top of each mission
+* Progress bar at the top of each mission
 * Modal that appears when you finish a mission, with the overall score (also appears on closed missions)
 
 ### Changed
 * After selecting a choice, the focus does not automatically go to the `submit` button. This works better with screen readers.
-* After submitting a response, the focus goes to the solution box, instead of the next question's first choice. Note that this also affects the scroll -- instead of scrolling all the way to the bottom of the page, the viewport stops with the solution box at the top.
+* After submitting a response, ~~the focus goes to the solution box, instead of the next question's first choice. Note that this also affects the scroll -- instead of scrolling all the way to the bottom of the page, the viewport stops with the solution box at the top.~~ Disabled all the auto-focus / scrolling. Currently, after submitting a response, focus remains where it was originally. The user is responsible for scrolling / moving down to the solution box and the next question.
 * `aria-label` for the hide / expand control to just say "toggle the choices and solution".
 * `Hide / expand question` now says `hide / show choices`.
 * Help button is now a link, which is semantically more correct.
 * Remove the `a`, `b`, `c`, `d` labels
+* The "-- of 3" now says "Unfinished (3)".
 * `Tried` and `Achieved` badges on the directive carousel are now styled text, instead of images.
 * "Try next goal question" link text changed to instruct students to pick a different goal question, and scrolls back to the target carousel instead of auto-magically selecting the next goal question (confusing for screen readers).
 * Use radio buttons for the choices instead of the custom widget.
