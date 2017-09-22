@@ -4,7 +4,7 @@ This page tracks the changes to the student app, made since August 2017, many of
 These can be found on the [release](https://github.com/wombats-writing-code/fbw-student/releases) page for this repository. They include tagged code releases for version control.
 
 ## 2017.08.r1
-This is the last release prior to any accessibility changes. It included the following changes:
+This is the [last release](https://github.com/wombats-writing-code/fbw-student/releases/tag/2017.08.r1) prior to any accessibility changes. It included the following changes:
 
 ### Added
 * Some of the `spec` test files were not getting run; added those back and fixed them. Specifically `getStudentResult`, `authenticateGuest`, and the component tests.
@@ -20,7 +20,7 @@ This is the last release prior to any accessibility changes. It included the fol
 * Refactor guest login identifiers to avoid collisions (when guest users got logged in as an existing guest).
 
 ## 2017.08.r2
-This is the first attempt at including some minor accessibility changes, and it was deployed on production for Fall 2017 on August 25, around noon EDT. It included the following changes:
+This is the [first attempt](https://github.com/wombats-writing-code/fbw-student/releases/tag/2017.08.r2) at including some minor accessibility changes, and it was deployed on production for Fall 2017 on August 25, around noon EDT. It included the following changes:
 
 ### Added
 * Alt-text on the target carousel icons.
@@ -37,7 +37,7 @@ This is the first attempt at including some minor accessibility changes, and it 
 * `Target` replaced with `Goal` throughout.
 
 ## 2017.09.r1
-This update was released on September 22, around 9:30am EDT. It includes many fixes for accessibility, as well as progress information for the students. Changes include:
+This update was released on [September 22](https://github.com/wombats-writing-code/fbw-student/releases/tag/2017.09.r1), around 9:30am EDT. It includes many fixes for accessibility, as well as progress information for the students. Changes include:
 
 ### Added
 * Alt-text for the checkmark / red X next to the choices.
