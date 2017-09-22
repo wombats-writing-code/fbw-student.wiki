@@ -36,8 +36,8 @@ This is the first attempt at including some minor accessibility changes, and it 
 * Removed italic fonts for the next question cue and goal texts.
 * `Target` replaced with `Goal` throughout.
 
-## 2017.xx.xx-rc1
-This work-in-progress version includes many more accessibility changes, and is planned for release before Spring 2018. Changes include:
+## 2017.09.r1
+This update was released on September 22, around 9:30am EDT. It includes many fixes for accessibility, as well as progress information for the students. Changes include:
 
 ### Added
 * Alt-text for the checkmark / red X next to the choices.
@@ -79,14 +79,19 @@ This work-in-progress version includes many more accessibility changes, and is p
 * Use `fieldset` and `legend` for the question text & radio buttons.
 * Wording in `NextCue.js`; removed `Not quite` from the cues.
 
+### Completed TODOs
+
+* ~~Need to test with kurzweil~~  Done -- reads okay.
+* ~~Change the skip-link text to say "skip to active question" instead of just main content?~~ Don't do this, because the `skip to main content` is on the select-course and select-mission pages, too, so changing the text would be confusing.
+
+# Work-in-progress
+
 ## TODOs
 This is the list of remaining accessibility todo's, in no particular order:
 * Check contrast on nav bar.
 * Check contrast on login page (more complicated, because of more visual elements).
 * Check font-size on login page, specifically the footer information.
 * Better error messaging for invalid guest usernames on login page.
-* ~~Need to test with kurzweil~~  Done -- reads okay.
-* ~~Change the skip-link text to say "skip to active question" instead of just main content?~~ Don't do this, because the `skip to main content` is on the select-course and select-mission pages, too, so changing the text would be confusing.
 
 ### Content-related
 * Alt-text for images (algebra)
