@@ -84,7 +84,13 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 * ~~Need to test with kurzweil~~  Done -- reads okay.
 * ~~Change the skip-link text to say "skip to active question" instead of just main content?~~ Don't do this, because the `skip to main content` is on the select-course and select-mission pages, too, so changing the text would be confusing.
 
-# Work-in-progress
+## Work-in-progress
+
+### Added
+* (instructor) Ability to move outcomes up / down when editing a mission. **SHOULD NOT** edit a mission that students have seen, as this will break the student experience.
+
+### Fixed
+* Allow for one-word guest usernames (Phase II mission description, Nav bar, and student Home screen all relied on this).
 
 ## TODOs
 This is the list of remaining accessibility todo's, in no particular order:
