@@ -97,7 +97,7 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 [This small update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2017.10.r1) shows the start time and deadline minutes on the "missions" page.
 
 ### Changed
-* Show hours and minutes, instead of just minutes, for each mission's start time and deadline.
+* Show hour and minutes, instead of just the hour, for each mission's start time and deadline.
 
 ## Work in progress
 
