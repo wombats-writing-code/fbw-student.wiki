@@ -93,6 +93,12 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 ### Fixed
 * Allow for one-word guest usernames (Phase II mission description, Nav bar, and student Home screen all relied on this).
 
+## 2017-10-r1
+[This small update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2017.10.r1) shows the start time and deadline minutes on the "missions" page.
+
+### Changed
+* Show hours and minutes, instead of just minutes, for each mission's start time and deadline.
+
 ## Work in progress
 
 ## TODOs
