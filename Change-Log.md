@@ -93,13 +93,13 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 ### Fixed
 * Allow for one-word guest usernames (Phase II mission description, Nav bar, and student Home screen all relied on this).
 
-## 2017-10-r1
+## 2017.10.r1
 [This small update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2017.10.r1) shows the start time and deadline minutes on the "missions" page. It was pushed out on October 6, 2017 around 9am EDT.
 
 ### Changed
 * Show hour and minutes, instead of just the hour, for each mission's start time and deadline.
 
-## 2017-11-r1
+## 2017.11.r1
 [This update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2017.11.r1) uses a scoped `fbw-platform-common` library and also generates the correct JWT tokens to talk to an updated backend. It was pushed out on November 14, 2017 around 9am EST.
 
 [Also includes an update of the instructor app](https://github.com/wombats-writing-code/fbw-instructor/tree/01489fd5e95a199b0d23fee79792d0eed9230ebf).
