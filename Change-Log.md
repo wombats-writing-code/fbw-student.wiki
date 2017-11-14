@@ -99,6 +99,12 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 ### Changed
 * Show hour and minutes, instead of just the hour, for each mission's start time and deadline.
 
+## 2017-11-14
+[This update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2017.11.r1) uses a scoped `fbw-platform-common` library and also generates the correct JWT tokens to talk to an updated backend. It was pushed out on November 14, 2017 around 9am EST.
+
+### Changed
+* Updated `fbw-platform-common` to be compatible with updated backend.
+
 ## Work in progress
 
 ## TODOs
