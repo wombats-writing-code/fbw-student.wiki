@@ -107,6 +107,9 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 ### Changed
 * Updated `fbw-platform-common` to be compatible with updated backend.
 
+## 2018.01.r1
+[This small update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2018.01.r1) updates the help video links and transcripts. It was pushed out on January 11, 2018 around 2pm EST.
+
 ## Work in progress
 
 ## TODOs
