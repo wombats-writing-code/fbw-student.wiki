@@ -110,6 +110,9 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 ## 2018.01.r1
 [This small update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2018.01.r1) updates the help video links and transcripts. It was pushed out on January 11, 2018 around 2pm EST.
 
+## 2018.01.r2
+[This small update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2018.01.r2) includes a route for the introduction video, so it can include subtitles and a transcript. It was pushed out on January 12, 2018 around noon EST.
+
 ## Work in progress
 
 ## TODOs
