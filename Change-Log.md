@@ -113,6 +113,9 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 ## 2018.01.r2
 [This small update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2018.01.r2) includes a route for the introduction video, so it can include subtitles and a transcript. It was pushed out on January 12, 2018 around noon EST.
 
+## 2018.05.r1
+[This update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2018.05.r1) includes the MathJax a11y plugin to enable better screenreader support. It was pushed to production on May 16, 2018 around 9:15 am, EDT.
+
 ## Work in progress
 
 ## TODOs
