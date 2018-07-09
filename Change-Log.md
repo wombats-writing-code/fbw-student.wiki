@@ -116,6 +116,17 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 ## 2018.05.r1
 [This update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2018.05.r1) includes the MathJax a11y plugin to enable better screenreader support. It was pushed to production on May 16, 2018 around 9:15 am, EDT.
 
+## 2018.07.r1
+[This update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2018.07.r1) includes the following changes:
+
+* Shows all Fly-by-Wire sections, including the past ones.
+* New guest registration / login system, relying on e-mail.
+* Rename things to Attempt 1 and 2.
+* Tried -> Completed.
+
+This was pushed out to production on July 9, 2018 around 10am EDT.
+
+
 ## Work in progress
 
 ## TODOs
