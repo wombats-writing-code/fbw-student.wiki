@@ -126,6 +126,10 @@ This update was released on [September 22](https://github.com/wombats-writing-co
 
 This was pushed out to production on July 9, 2018 around 10am EDT.
 
+## 2018.08.r1
+[This update](https://github.com/wombats-writing-code/fbw-student/releases/tag/2018.08.r1) includes a hardcoded exception for Accounting 121, section 201 to show up in the course list for Fall 2018 only.
+
+This was pushed out to production on August 6, 2018 around 8:30pm EDT.
 
 ## Work in progress
 
